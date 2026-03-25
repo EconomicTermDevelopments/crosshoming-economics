@@ -1,0 +1,26 @@
+{
+  "term": "Crosshoming",
+  "definition": "Agents simultaneously maintaining active participation on multiple competing platforms.",
+  "etymology": "Compound construction combining:.",
+  "field": "Platform Economics",
+  "subfields": [
+    "Platform Economics",
+    "Digital Markets and Competition",
+    "Labor Economics (Gig Economy)"
+  ],
+  "jel_codes": [
+    "D43",
+    "J46",
+    "L86"
+  ],
+  "synonyms": [
+    "multi-platform participation"
+  ],
+  "related_concepts": [
+    "Multi-homing",
+    "Platform competition",
+    "Switching behavior"
+  ],
+  "first_usage": "2026",
+  "status": "emerging"
+}

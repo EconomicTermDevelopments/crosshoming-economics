@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this framework, please cite it as below."
+title: "Introducing Crosshoming: A Computational Framework for Platform Economics"
+authors:
+  - name: "Economic Research Collective"
+version: "1.0.0"
+date-released: "2026-02-17"
+license: MIT
+repository-code: "https://github.com/EconomicTermDevelopments/crosshoming-economics"
+keywords:
+  - economics
+  - crosshoming
+  - platform-economics
+  - computational-framework
+  - emerging-terminology
+abstract: "Crosshoming is defined here as agents simultaneously maintaining active participation on multiple competing platforms. This paper develops Crosshoming as a computational framework for platform economics by linking the concept to simultaneous participation of agents across competing platforms, formalizing multi-platform engagement reducing exclusivity and reshaping competitive moats, and operationalizing Crosshoming with a transparent index built from channels such as multi platform participation, platform switch frequency, portability ease, and exclusivity constraint, while also showing how Crosshoming can support comparative statics, empirical measurement, and policy simulation in reproducible economic research."

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://economictermdevelopments.github.io/crosshoming-economics/sitemap.xml
